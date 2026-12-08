@@ -1,0 +1,1 @@
+export function saveTasks(tasks) { console.log("Saved:", tasks); }
